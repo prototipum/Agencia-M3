@@ -1,0 +1,15 @@
+{
+  "name": "teste-m3",
+  "version": "1.0.0",
+  "description": "Teste para agência digital",
+  "license": "ISC",
+  "author": "Ygor Scofano",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

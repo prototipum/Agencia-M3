@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="robots" content="index, follow">
+        <meta name="googlebot" content="index, follow">
+        <link rel="icon" href="/favicon.png" type="image/x-icon">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="theme-color" content="#FEBA17">
+        <meta name="description" content="M3">
+        <meta name="keywords" content="M3">
+        <meta name="generator" content="Visual Studio Code">
+        <meta name="author" content="Ygor Scofano">
+        <meta name="date" content="28-09-2025">
+        <title>Página</title>
+        <link rel="stylesheet" href="/stylesheet/style.css">
+    </head>
+    <body>
+        <header class="header">
+            <img src="images/logo/logo.svg" class="mb" alt="Logo M3">
+            <img src="images/misc/cart.svg" class="mb" alt="Cart">
+        </header>
+        <form class="form">
+        <div class="top_above">
+            <h2 class="h2_main">Blusas</h2>
+            <select name="order" id="order">
+                <option value="recent">Popularidade</option>
+                <option value="low-price">Menor preço</option>
+                <option value="high-price">Maior preço</option>
+            </select>
+        </div>
+        <div class="grid_main_div">
+            <div class="buttons_mobile">
+                <button type="button" class="btn_top filter">Filtrar</button>
+                <button type="button" class="btn_top order">Ordenar</button>
+            </div>
+            <div class="order_inputs">
+                <label>
+                    <input type="radio" name="order_mobile_input" class="order_mobile" value="recent">
+                    Mais recente</label>
+                <label>
+                    <input type="radio" name="order_mobile_input" class="order_mobile" value="high-price">
+                    Maior preço</label>
+                <label>
+                    <input type="radio" name="order_mobile_input" class="order_mobile" value="low-price">
+                    Menor preço</label>
+            </div>
+            <aside class="aside">
+                <div class="holder_title_form"><h2 class="h2_form">Cores</h2><img src="images/misc/vector.svg" alt="" class="vector_img"></div>
+                <div class="colors auto_close">
+                    <label class="checkbox-square">
+                        <input type="checkbox" name="color" value="Amarelo">
+                        <span class="custom-square"></span>
+                        <span class="color_name">Amarelo</span>
+                    </label>
+                    <label class="checkbox-square">
+                        <input type="checkbox" name="color" value="Azul">
+                        <span class="custom-square"></span>
+                        <span class="color_name">Azul</span>
+                    </label>
+                    <label class="checkbox-square">
+                        <input type="checkbox" name="color" value="Branco">
+                        <span class="custom-square"></span>
+                        <span class="color_name">Branco</span>
+                    </label>
+                    <label class="checkbox-square">
+                        <input type="checkbox" name="color" value="Cinza">
+                        <span class="custom-square"></span>
+                        <span class="color_name">Cinza</span>
+                    </label>
+                    <label class="checkbox-square">
+                        <input type="checkbox" name="color" value="Laranja">
+                        <span class="custom-square"></span>
+                        <span class="color_name">Laranja</span>
+                    </label>
+                </div>
+                <div class="holder_title_form"><h2 class="h2_form">Tamanhos</h2><img src="images/misc/vector.svg" alt="" class="vector_img"></div>
+                <div class="sizes_div auto_close">
+                    <label class="checkbox-square-size">
+                        <input type="checkbox" name="size" value="P">
+                        <span class="custom-square-size">
+                            <span class="size_name">P</span>
+                        </span>
+                    </label>
+                    <label class="checkbox-square-size">
+                        <input type="checkbox" name="size" value="M">
+                        <span class="custom-square-size">
+                            <span class="size_name">M</span>
+                        </span>
+                    </label>
+                    <label class="checkbox-square-size">
+                        <input type="checkbox" name="size" value="G">
+                        <span class="custom-square-size">
+                            <span class="size_name">G</span>
+                        </span>
+                    </label>
+                    <label class="checkbox-square-size">
+                        <input type="checkbox" name="size" value="GG">
+                        <span class="custom-square-size">
+                            <span class="size_name">GG</span>
+                        </span>
+                    </label>
+                    <label class="checkbox-square-size">
+                        <input type="checkbox" name="size" value="U">
+                        <span class="custom-square-size">
+                            <span class="size_name">U</span>
+                        </span>
+                    </label>
+                    <label class="checkbox-square-size">
+                        <input type="checkbox" name="size" value="36">
+                        <span class="custom-square-size">
+                            <span class="size_name">36</span>
+                        </span>
+                    </label>
+                    <label class="checkbox-square-size">
+                        <input type="checkbox" name="size" value="38">
+                        <span class="custom-square-size">
+                            <span class="size_name">38</span>
+                        </span>
+                    </label>
+                    <label class="checkbox-square-size">
+                        <input type="checkbox" name="size" value="40">
+                        <span class="custom-square-size">
+                            <span class="size_name">40</span>
+                        </span>
+                    </label>
+                    <label class="checkbox-square-size">
+                        <input type="checkbox" name="size" value="36">
+                        <span class="custom-square-size">
+                            <span class="size_name">36</span>
+                        </span>
+                    </label>
+                    <label class="checkbox-square-size">
+                        <input type="checkbox" name="size" value="38">
+                        <span class="custom-square-size">
+                            <span class="size_name">38</span>
+                        </span>
+                    </label>
+                </div>
+                <div class="holder_title_form"><h2 class="h2_form">Faixa de preços</h2><img src="images/misc/vector.svg" alt="" class="vector_img"></div>
+                <div class="prices_tags auto_close">
+                    <label class="radio-price">
+                        <input type="radio" name="price" id="price-todos" checked>
+                        <div class="square-price"></div>
+                        <span class="price_name">Todos</span>
+                    </label>
+                    <label class="radio-price">
+                        <input type="radio" name="price" id="price-0-50">
+                        <div class="square-price"></div>
+                        <span class="price_name">de R$0 até R$50</span>
+                    </label>
+                    <label class="radio-price">
+                        <input type="radio" name="price" id="price-51-150">
+                        <div class="square-price"></div>
+                        <span class="price_name">de R$51 até R$150</span>
+                    </label>
+                    <label class="radio-price">
+                        <input type="radio" name="price" id="price-151-300">
+                        <div class="square-price"></div>
+                        <span class="price_name">de R$151 até R$300</span>
+                    </label>
+                    <label class="radio-price">
+                        <input type="radio" name="price" id="price-301-500">
+                        <div class="square-price"></div>
+                        <span class="price_name">de R$301 até R$500</span>
+                    </label>
+                    <label class="radio-price">
+                        <input type="radio" name="price" id="price-500">
+                        <div class="square-price"></div>
+                        <span class="price_name">a partir de R$ 500</span>
+                    </label>
+                </div>
+            </aside>
+            <main class="main"></main>
+        </div>
+        </form>
+        <footer class="footer"><p class="copy">M3: Implantação de E-commerce VTEX</p></footer>
+    </body>
+    <script src="/script/script.js"></script>
+</html>

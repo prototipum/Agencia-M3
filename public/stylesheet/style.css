@@ -1,0 +1,353 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poly:ital@0;1&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+body {
+font-family: "Open Sans", "Arial", "Helvetica", sans-serif;
+color: #333;
+background-color: #FFF;
+font-size: 16px;
+margin: 0;
+}
+img {
+display: block;
+max-width: 100%;
+}
+h1, h2, h3, h4, h5, h6 {
+font-size: 1.5rem;
+font-weight: 400;
+line-height: 1.1;
+margin: 0;
+}
+p {
+margin: 0;
+line-height: 1.5;
+font-size: 1rem;
+}
+ul, ol {
+list-style: none;
+}
+a {
+color: inherit;
+text-decoration: none;
+}
+a:hover {
+text-decoration: underline;
+}
+.header {
+display: flex;
+align-items: center;
+justify-content: space-between;
+border-bottom: 2px solid #C7C7C7;
+}
+.mb {
+padding-bottom: 1px;
+}
+.copy {
+font-size: 1.14rem;
+padding: 7px 0;
+color: #FFF;
+}
+.footer {
+display: flex;
+align-items: center;
+justify-content: center;
+background: #000;
+margin-top: 200px;
+}
+.grid_main_div {
+display: grid;
+justify-content: space-between;
+grid-template-columns: minmax(0, 210px) minmax(195px, 980px);
+}
+.top_above {
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+.top_above .h2_main {
+font-size: 2rem;
+}
+.h2_form {
+margin-bottom: 10px;
+font-size: 1rem;
+padding-top: 20px;
+text-transform: uppercase;
+}
+/* custom form aspect */
+/* select input */
+select {
+padding: 10px;
+border: 1px solid rgba(0, 0, 0, 0.5);
+font-size: 1rem;
+}
+option {
+padding: 10px;
+color: #000;
+height: 200px;
+}
+select option:checked {
+background-color: #00c8f0; /* azul da imagem */
+color: #fff;
+}
+select option:hover {
+background-color: #000; /* azul da imagem */
+color: #fff;
+}
+/* select input */
+/* color input */
+.colors {
+flex-direction: column;
+}
+.checkbox-square {
+cursor: pointer;
+display: flex;
+align-items: center;
+margin-bottom: 4px;
+color: #000;
+font-size: 1.14rem;
+}
+.checkbox-square input[type="checkbox"] {
+display: none;
+}
+.custom-square {
+display: block;
+width: 16px;
+height: 16px;
+border: 1px solid #000;
+opacity: 0.5;
+}
+.checkbox-square input[type="checkbox"]:checked + .custom-square::after {
+content: "";
+display: block;
+margin: 2px;
+width: 10px;
+height: 10px;
+background: #00C0EE;
+}
+/* color input */
+/* size input */
+.custom-square-size {
+display: flex;
+align-items: center;
+justify-content: center;
+width: 32px;
+height: 32px;
+border: 1px solid #000;
+opacity: 0.5;
+cursor: pointer;
+}
+.checkbox-square-size input[type="checkbox"] {
+display: none;
+}
+.checkbox-square-size input[type="checkbox"]:checked + .custom-square-size {
+border-color: #00C0EE;
+}
+.checkbox-square-size input[type="checkbox"]:checked + .custom-square-size .size_name {
+color: #00C0EE;
+}
+/* size input */
+/* price input */
+.radio-price {
+display: flex;
+cursor: pointer;
+align-items: center;
+margin-bottom: 4px;
+color: #000;
+font-size: 1.14rem;
+}
+.radio-price input[type="radio"] {
+display: none;
+}
+.square-price {
+display: block;
+width: 16px;
+height: 16px;
+border: 1px solid #000;
+opacity: 0.5;
+margin-right: 10px;
+flex-shrink: 0;
+}
+.radio-price input[type="radio"]:checked + .square-price::after {
+content: "";
+display: block;
+margin: 2px;
+width: 10px;
+height: 10px;
+background: #00C0EE;
+}
+/* price input */
+/* custom form aspect */
+.color_name {
+margin-left: 10px;
+}
+.price_name {
+display: inline-block;
+font-size: 1.14rem;
+}
+.sizes_div {
+display: flex;
+flex-wrap: wrap;
+gap: 8px;
+}
+.main {
+display: inline-grid;
+justify-content: center;
+gap: 2.5rem;
+grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+}
+.product {
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.product_title {
+text-align: center;
+font-size: 1.14rem;
+color: #000;
+padding: 10px 0;
+text-transform: uppercase;
+}
+.prices_tags {
+flex-direction: column;
+}
+.price_tag {
+color: #000;
+font-size: 1rem;
+text-align: center;
+font-weight: bold;
+}
+.parce_tag {
+color: #666;
+margin-top: 1px;
+}
+.buy_btn {
+margin-top: 14px;
+background-color: #000;
+color: #FFF;
+border: none;
+border-radius: none;
+padding: 7px 62px;
+text-transform: uppercase;
+font-weight: 700;
+font-size: .875rem;
+}
+.buttons_mobile {
+display: flex;
+margin: 34px 16px;
+}
+.btn_top {
+border: 1px solid #666;
+flex-grow: 1;
+display: flex;
+align-items: center;
+background: none;
+color: #666;
+font-weight: 400;
+font-size: 1.5rem;
+padding: 8px 0;
+cursor: pointer;
+outline: none;
+justify-content: center;
+}
+.holder_title_form {
+display: flex;
+cursor: pointer;
+justify-content: space-between;
+}
+.auto_close {
+display: none;
+}
+.active_content_list {
+display: flex;
+}
+.order_inputs {
+color: #000;
+display: none;
+font-size: 2rem;
+flex-direction: column;
+gap: 30px;
+margin-bottom: 50px;
+}
+.active_order_filter {
+display: flex;
+}
+.order_mobile {
+display: none;
+}
+@media screen and (min-width: 1500px) {
+    .header {
+    padding: 1rem 162px;
+    }
+    .grid_main_div {
+    padding: 0 162px;
+    }
+    .top_above {
+    padding: 40px 162px;
+    margin-bottom: 65px;
+    }
+}
+@media screen and (min-width: 768px) {
+    .holder_title_form {
+    font-size: 1.5rem;
+    color: #666;
+    }
+    .buttons_mobile {
+    display: none;
+    }
+    .holder_title_form {
+    cursor: auto;
+    }
+    .vector_img {
+    display: none;
+    }
+    .auto_close {
+    display: flex;
+    }
+}
+@media screen and (max-width: 768px) {
+    .grid_main_div {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+    }
+    .aside {
+    display: none;
+    }
+    .top_above {
+    justify-content: center;
+    margin-bottom: 0 !important;
+    }
+    #order {
+    display: none;
+    }
+    .aside {
+    margin-bottom: 50px;
+    }
+    .price_name {
+    font-size: .875rem;
+    }
+    .color_name {
+    font-size: .875rem;
+    }
+}
+@media screen and (max-width: 1500px) {
+    .header {
+        padding: 1rem 26px;
+    }
+    .main {
+        gap: 2.1rem;
+    }
+    .grid_main_div {
+        padding: 0 26px;
+    }
+    .top_above {
+        padding: 40px 26px;
+        margin-bottom: 65px;
+    }
+}
+.active_aside {
+display: block;
+}
