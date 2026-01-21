@@ -294,12 +294,10 @@ display: none;
     .holder_title_form {
     font-size: 1.5rem;
     color: #666;
+    cursor: auto;
     }
     .buttons_mobile {
     display: none;
-    }
-    .holder_title_form {
-    cursor: auto;
     }
     .vector_img {
     display: none;
